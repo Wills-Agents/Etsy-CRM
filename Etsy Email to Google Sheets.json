@@ -6,10 +6,9 @@
         "operation": "append",
         "documentId": {
           "__rl": true,
-          "value": "1gTvGpdGiLVYUxApYc3Twss3W8Zg8KPD6sHShAX-o70s",
+          "value": "YOUR_SPREADSHEET_ID",
           "mode": "list",
-          "cachedResultName": "Etsy Transactions YT Demo",
-          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1gTvGpdGiLVYUxApYc3Twss3W8Zg8KPD6sHShAX-o70s/edit?usp=drivesdk"
+          "cachedResultName": "Your Google Sheet Name"
         },
         "sheetName": {
           "__rl": true,
@@ -79,7 +78,7 @@
       ],
       "credentials": {
         "googleSheetsOAuth2Api": {
-          "id": "vBpxQYDftFRyJicl",
+          "id": "YOUR_GOOGLE_SHEETS_CREDENTIAL_ID",
           "name": "Google Sheets account"
         }
       }
@@ -97,11 +96,11 @@
         320,
         -320
       ],
-      "webhookId": "f9411497-c2e6-4019-8582-cea9bdc55caa",
+      "webhookId": "YOUR_WEBHOOK_ID",
       "credentials": {
         "gmailOAuth2": {
-          "id": "S2DzGBT2Y2c40pbn",
-          "name": "KitWll"
+          "id": "YOUR_GMAIL_CREDENTIAL_ID",
+          "name": "Your Gmail Account"
         }
       }
     },
@@ -130,8 +129,8 @@
       ],
       "credentials": {
         "gmailOAuth2": {
-          "id": "S2DzGBT2Y2c40pbn",
-          "name": "KitWll"
+          "id": "YOUR_GMAIL_CREDENTIAL_ID",
+          "name": "Your Gmail Account"
         }
       }
     },
@@ -140,7 +139,7 @@
         "promptType": "define",
         "text": "={{ $json.textAsHtml }}",
         "options": {
-          "systemMessage": "=Extract the following from this Etsy transaction email and return ONLY a JSON object with these exact keys: Date, Name, Email, WhatTheyOrdered. If multiple items ordered, set WhatTheyOrdered to 'Bulk'. Return nothing else, no explanation, no markdown, just the raw JSON\n\nThe email will be from the buyer not transaction@etsy.com any etsy.com and not kitchingwill02@gmail.com as this is my email. \n\nPull the date from this, in MM-DD-YYYY {{ $json.headers.date }}"
+          "systemMessage": "=Extract the following from this Etsy transaction email and return ONLY a JSON object with these exact keys: Date, Name, Email, WhatTheyOrdered. If multiple items ordered, set WhatTheyOrdered to 'Bulk'. Return nothing else, no explanation, no markdown, just the raw JSON\n\nThe email will be from the buyer not transaction@etsy.com or any etsy.com domain and not your-email@gmail.com as this is your email. \n\nPull the date from this, in MM-DD-YYYY {{ $json.headers.date }}"
         }
       },
       "type": "@n8n/n8n-nodes-langchain.agent",
@@ -172,7 +171,7 @@
       "name": "Anthropic Chat Model",
       "credentials": {
         "anthropicApi": {
-          "id": "Swywz50G8aEMSGmN",
+          "id": "YOUR_ANTHROPIC_CREDENTIAL_ID",
           "name": "Claude API"
         }
       }
@@ -256,14 +255,7 @@
   },
   "active": false,
   "settings": {
-    "executionOrder": "v1",
-    "binaryMode": "separate"
+    "executionOrder": "v1"
   },
-  "versionId": "605c9f2a-d044-4ab2-9cac-69d0c9bb95aa",
-  "meta": {
-    "templateCredsSetupCompleted": true,
-    "instanceId": "5936c03e38028312ae06387d8188edc8cb38554a3a883aeedefa314683048033"
-  },
-  "id": "IlTv7cPhnJQwZvfw",
   "tags": []
 }
